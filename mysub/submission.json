@@ -1,0 +1,53 @@
+{
+ "team": "your team",
+ "design": "linear decoder: 8-bit weights per channel and axis, a leaky integrator per axis",
+ "category": "weights in flip-flops, loaded through the configuration port",
+ "rtl": [
+  "rtl/neat_decoder.v"
+ ],
+ "clock_period_ns": 200,
+ "utilisation_pct": 50,
+ "sessions": {
+  "indy_20160622_01": {
+   "affine": {
+    "x": [
+     0.00025018601187273864,
+     0.041169157286519924
+    ],
+    "y": [
+     0.00011067272886725725,
+     -0.02233749854002732
+    ]
+   }
+  },
+  "indy_20160630_01": {
+   "affine": {
+    "x": [
+     0.0005269894056286278,
+     0.007620085081143366
+    ],
+    "y": [
+     0.00044595221820068186,
+     0.3031340119048632
+    ]
+   }
+  },
+  "indy_20170131_02": {
+   "affine": {
+    "x": [
+     0.000438255556414841,
+     -0.01753595958912483
+    ],
+    "y": [
+     0.0003276172221807016,
+     0.032461828378104504
+    ]
+   }
+  }
+ },
+ "pipeline": {
+  "train": "pipeline/run_pipeline.sh train {data_dir}",
+  "generate": "pipeline/run_pipeline.sh generate {session}"
+ },
+ "notes": "The starter design: an example to copy, not an entry. Training takes 20 s on one CPU thread, no GPU."
+}
